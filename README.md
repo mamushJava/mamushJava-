@@ -15,5 +15,5 @@ Actualmente estudio en el **CPR Liceo La Paz** (A Coruña).
 
 ### 📫 Cómo contactarme
 *   **Email:** promamushgomez@gmail.com
-*  [ **LinkedIn:** ](https://www.linkedin.com/in/m%C3%A1mush-g%C3%B3mez-g%C3%B3mez-08864a437/)
+*  [ **LinkedIn** ](https://www.linkedin.com/in/m%C3%A1mush-g%C3%B3mez-g%C3%B3mez-08864a437/)
 *   **Ubicación:** A Coruña, España 🇪🇸
